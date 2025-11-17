@@ -1,0 +1,56 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly proga2, Version=1.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Interface IPrintable: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, BeforeFieldInit
+  Methods:
+    Print(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Class Shape: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    Area(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Perimeter(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Print(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Serialize(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Deserialize(String): PrivateScope, Public, Static, HideBySig
+Class Circle: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :Shape
+    Void .ctor(Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    IPrintable
+  Methods:
+    Area(): PrivateScope, Public, Final, Virtual, HideBySig
+    Perimeter(): PrivateScope, Public, Final, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Final, Virtual, HideBySig
+    Print(): PrivateScope, Public, Final, Virtual, HideBySig
+    Serialize(): PrivateScope, Public, Final, Virtual, HideBySig
+Class Rectangle: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :Shape
+    Void .ctor(Double, Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    IPrintable
+  Methods:
+    Area(): PrivateScope, Public, Final, Virtual, HideBySig
+    Perimeter(): PrivateScope, Public, Final, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Final, Virtual, HideBySig
+    Print(): PrivateScope, Public, Final, Virtual, HideBySig
+    Serialize(): PrivateScope, Public, Final, Virtual, HideBySig
+Class Triangle: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :Shape
+    Void .ctor(Double, Double, Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    IPrintable
+  Methods:
+    Perimeter(): PrivateScope, Public, Final, Virtual, HideBySig
+    Area(): PrivateScope, Public, Final, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Final, Virtual, HideBySig
+    Print(): PrivateScope, Public, Final, Virtual, HideBySig
+    Serialize(): PrivateScope, Public, Final, Virtual, HideBySig
